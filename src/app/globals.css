@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-c21-ink text-c21-cream antialiased;
+  }
+  ::selection {
+    @apply bg-c21-gold/30 text-c21-cream;
+  }
+  /* Scrollbar discreta dourada */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0b0c;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a2e;
+    border-radius: 6px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #9c7e3f;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-gold-sheen px-8 py-4
+           text-sm font-semibold uppercase tracking-[0.15em] text-c21-ink shadow-lg shadow-c21-gold/10
+           transition-all hover:brightness-110 hover:shadow-c21-gold/30 focus:outline-none
+           focus:ring-2 focus:ring-c21-gold focus:ring-offset-2 focus:ring-offset-c21-ink
+           disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-c21-gold/50 px-7 py-4
+           text-sm font-semibold uppercase tracking-[0.15em] text-c21-gold transition-all
+           hover:border-c21-gold hover:bg-c21-gold/10;
+  }
+  .eyebrow {
+    @apply mb-4 inline-block text-xs font-semibold uppercase tracking-[0.35em] text-c21-gold;
+  }
+  .heading {
+    @apply font-display font-bold leading-tight text-c21-cream;
+  }
+  .hairline {
+    @apply h-px w-16 bg-gold-sheen;
+  }
+
+  /* Formulário (tema escuro) */
+  .field-label {
+    @apply mb-2 block text-xs font-semibold uppercase tracking-[0.12em] text-c21-cream-dim;
+  }
+  .field-input {
+    @apply w-full rounded-sm border border-c21-line bg-c21-ink px-4 py-3.5 text-c21-cream
+           placeholder:text-c21-cream-dim/40 transition-colors focus:border-c21-gold
+           focus:outline-none focus:ring-1 focus:ring-c21-gold;
+  }
+  .field-input option {
+    @apply bg-c21-ink-soft text-c21-cream;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

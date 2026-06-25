@@ -1,0 +1,12 @@
+FOTO DA BÁRBARA
+================
+
+A foto está instalada: public/barbara.png
+(PNG de corpo inteiro, fundo 100% transparente)
+
+Onde aparece:
+- Hero (página inicial): figura à direita, ancorada em baixo
+- Secção "Sobre": retrato dentro da moldura dourada
+
+Para substituir, basta trocar o ficheiro public/barbara.png por outro
+com o mesmo nome (de preferência também PNG transparente, vertical).
